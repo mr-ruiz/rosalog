@@ -29,8 +29,9 @@ row-level security in `schema.sql` are what keep your entries private.
 ## Using it
 
 - **Export CSV** downloads every entry. Do this now and then as a backup.
-- **Ask Claude about your log** copies your entries and your question so you
-  can paste them into a chat at claude.ai.
+- **2 Week List View** shows the last 14 days as a table. Select a date to
+  edit that day.
+- To ask Claude about your log, export the CSV and share it in a chat.
 - Supabase pauses free projects with no database activity for about a week.
   Logging an entry counts as activity.
 
