@@ -6,6 +6,6 @@
 // The public key is safe in a public repo because row-level security
 // (see schema.sql) only lets a signed-in user read and write their own rows.
 window.BODYLOG_CONFIG = {
-  supabaseUrl: "https://YOUR-PROJECT-REF.supabase.co",
-  supabaseAnonKey: "YOUR-PUBLIC-ANON-OR-PUBLISHABLE-KEY"
+  supabaseUrl: "https://wdxcvasheytjripmkznc.supabase.co/rest/v1/",
+  supabaseAnonKey: "sb_publishable_974jh_w7sWJGtdoU56iU-g_EiWax7xU"
 };
